@@ -1,0 +1,44 @@
+[
+  {
+    "nombre": "Yamaha YZF-R1",
+    "cilindraje": "998 cc",
+    "velocidad_maxima": "299 km/h",
+    "potencia": "200 hp",
+    "imagen": "https://www.demotos.com.co/wp-content/uploads/2024/09/Yamaha-R1-2025-02.webp"
+  },
+  {
+    "nombre": "Honda CBR1000RR-R Fireblade",
+    "cilindraje": "999 cc",
+    "velocidad_maxima": "299 km/h",
+    "potencia": "214 hp",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6XDhFNO63nzY9VKdhWTaKfVbAbkNWJXd-3Q&s"
+  },
+  {
+    "nombre": "Kawasaki Ninja H2",
+    "cilindraje": "998 cc",
+    "velocidad_maxima": "337 km/h",
+    "potencia": "228 hp",
+    "imagen": "https://preview.redd.it/good-beginner-motorcycle-2023-kawasaki-ninja-h2-v0-3giesgsy916b1.jpg?width=1080&crop=smart&auto=webp&s=cf6260212f440eb5a7e81e7ea460e78b2eaabac1"
+  },
+  {
+    "nombre": "Suzuki GSX-R1000R",
+    "cilindraje": "999 cc",
+    "velocidad_maxima": "299 km/h",
+    "potencia": "202 hp",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_796075-MCO90863690113_082025-O.webp"
+  },
+  {
+    "nombre": "BMW S 1000 RR",
+    "cilindraje": "999 cc",
+    "velocidad_maxima": "303 km/h",
+    "potencia": "205 hp",
+    "imagen": "https://www.invoxia.com/blog/gpstrackers/bmw-s1000rr-how-to-protect-this-exceptional-motorcycle/bmw-s1000rr-how-to-protect-your-motorcycle.jpg"
+  },
+  {
+    "nombre": "Ducati Panigale V4",
+    "cilindraje": "1103 cc",
+    "velocidad_maxima": "306 km/h",
+    "potencia": "215 hp",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Ducati_Panigale_V4_-_Tuning_World_Bodensee_2018%2C_Friedrichshafen_%28OW1A0484%29.jpg"
+  }
+]
